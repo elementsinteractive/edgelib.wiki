@@ -1,1 +1,1 @@
-Welcome to the edgelib wiki!
+Documentation is located in the [EDGELIB source repository](https://github.com/elementsinteractive/edgelib/tree/master/documentation).
